@@ -1,6 +1,6 @@
 # ⚡ Discord Orbs Quester Pro
 
-<img width="1280" height="640" alt="social-preview" src="https://github.com" />
+<img width="1280" height="640" alt="social-preview" src="./social-preview.png" />
 
 
 `🟡 JavaScript (ES2023+)` • `🟣 Discord Desktop (Stable / PTB / Canary)` • `🟢 v1.1.0`
