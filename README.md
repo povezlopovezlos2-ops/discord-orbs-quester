@@ -1,3 +1,4 @@
+<img width="1280" height="640" alt="social-preview" src="https://github.com/user-attachments/assets/85f3a9b6-ed28-45f4-bc0c-a4a4b0f370f5" />
 # ⚡ Discord Orbs Quester Pro
 
 `🟡 JavaScript (ES2023+)` • `🟣 Discord Desktop (Stable / PTB / Canary)` • `🟢 v1.1.0`
