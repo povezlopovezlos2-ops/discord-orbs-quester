@@ -1,8 +1,7 @@
 # ⚡ Discord Orbs Quester Pro
 
-![JavaScript](https://shields.io)
-![Discord](https://shields.io)
-![Status](https://shields.io)
+`🟡 JavaScript (ES2023+)` • `🟣 Discord Desktop (Stable / PTB / Canary)` • `🟢 Active`
+
 
 
 > **[🇬🇧 English](#-english)** | **[🇷🇺 Русский](#-русский)**
