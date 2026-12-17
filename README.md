@@ -2,7 +2,8 @@
 
 ![JavaScript](https://shields.io)
 ![Discord](https://shields.io)
-![License](https://shields.io)
+![Status](https://shields.io)
+
 
 > **[🇬🇧 English](#-english)** | **[🇷🇺 Русский](#-русский)**
 
